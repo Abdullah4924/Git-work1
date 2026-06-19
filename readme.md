@@ -1,0 +1,1 @@
+this is the readme file for my new git repository i started learning devops tools to became a successful devops engineer. and my journey started now. git is my first step to learn about git and github.
